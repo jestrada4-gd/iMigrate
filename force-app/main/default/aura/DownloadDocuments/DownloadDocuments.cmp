@@ -1,0 +1,10 @@
+<aura:component controller="IMigrateDownload" implements="force:hasRecordId,flexipage:availableForRecordHome,force:appHostable" >
+    <aura:attribute name="recordId" type="String" />
+    <aura:attribute name="isLoading" type="Boolean" default="false" />
+
+    <div class="centered-container">
+        <p class="instruction-text">Click the button below to download your file.</p>
+        <lightning:button label="Download" onclick="{!c.handleDownload}" variant="brand" />
+        <lightning:spinner aura:id="spinner" alternativeText="Loading" size="small" class="{!v.isLoading ? '' : 'slds-hide'}" />
+    </div>
+</aura:component>

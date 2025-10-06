@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Unqualified</fullName>
+        <default>false</default>
+        <label>Unqualified</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - Lack of Trust</fullName>
+        <default>false</default>
+        <label>Turned Down - Lack of Trust</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - High Cost</fullName>
+        <default>false</default>
+        <label>Turned Down - High Cost</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - No Funds</fullName>
+        <default>false</default>
+        <label>Turned Down - No Funds</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - Not Interested</fullName>
+        <default>false</default>
+        <label>Turned Down - Not Interested</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - Attorney</fullName>
+        <default>false</default>
+        <label>Turned Down - Attorney</label>
+    </customValue>
+    <customValue>
+        <fullName>Turned Down - Competitor</fullName>
+        <default>false</default>
+        <label>Turned Down - Competitor</label>
+    </customValue>
+    <customValue>
+        <fullName>Client Unresponsive</fullName>
+        <default>false</default>
+        <label>Client Unresponsive</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Other</label>
+    </customValue>
+    <masterLabel>Closed Reasons</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

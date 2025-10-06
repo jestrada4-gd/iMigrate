@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>T-Visa</fullName>
+        <default>false</default>
+        <label>T-Visa</label>
+    </customValue>
+    <customValue>
+        <fullName>Affirmative Asylum</fullName>
+        <default>false</default>
+        <label>Affirmative Asylum</label>
+    </customValue>
+    <customValue>
+        <fullName>No Strategy Found</fullName>
+        <default>false</default>
+        <label>No Strategy Found</label>
+    </customValue>
+    <customValue>
+        <fullName>VAWA Child Based</fullName>
+        <default>false</default>
+        <label>VAWA Child Based</label>
+    </customValue>
+    <customValue>
+        <fullName>VAWA Spouse Based</fullName>
+        <default>false</default>
+        <label>VAWA Spouse Based</label>
+    </customValue>
+    <customValue>
+        <fullName>VAWA</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>VAWA</label>
+    </customValue>
+    <masterLabel>Strategies</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

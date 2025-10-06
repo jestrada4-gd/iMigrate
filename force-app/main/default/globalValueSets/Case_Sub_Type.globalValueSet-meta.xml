@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>AOS</fullName>
+        <default>false</default>
+        <label>AOS</label>
+    </customValue>
+    <customValue>
+        <fullName>AOS Waivers</fullName>
+        <default>false</default>
+        <label>AOS Waivers</label>
+    </customValue>
+    <customValue>
+        <fullName>Standalone</fullName>
+        <default>false</default>
+        <label>Standalone</label>
+    </customValue>
+    <customValue>
+        <fullName>DV (Domestic Violence)</fullName>
+        <default>false</default>
+        <label>DV (Domestic Violence)</label>
+    </customValue>
+    <customValue>
+        <fullName>Affirmative Asylum</fullName>
+        <default>false</default>
+        <label>Affirmative Asylum</label>
+    </customValue>
+    <customValue>
+        <fullName>LT (Labor Trafficking)</fullName>
+        <default>false</default>
+        <label>LT (Labor Trafficking)</label>
+    </customValue>
+    <customValue>
+        <fullName>STT (Smuggled Turned Trafficking)</fullName>
+        <default>false</default>
+        <label>STT (Smuggled Turned Trafficking)</label>
+    </customValue>
+    <masterLabel>Case Sub Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

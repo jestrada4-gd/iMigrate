@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Child</fullName>
+        <default>false</default>
+        <label>Child</label>
+    </customValue>
+    <customValue>
+        <fullName>Spouse</fullName>
+        <default>false</default>
+        <label>Spouse</label>
+    </customValue>
+    <customValue>
+        <fullName>Child with Derivatives</fullName>
+        <default>false</default>
+        <label>Child with Derivatives</label>
+    </customValue>
+    <customValue>
+        <fullName>Spouse with Derivatives</fullName>
+        <default>false</default>
+        <label>Spouse with Derivatives</label>
+    </customValue>
+    <customValue>
+        <fullName>One Applicant</fullName>
+        <default>false</default>
+        <label>One Applicant</label>
+    </customValue>
+    <customValue>
+        <fullName>Two Applicants</fullName>
+        <default>false</default>
+        <label>Two Applicants</label>
+    </customValue>
+    <customValue>
+        <fullName>Three Applicants</fullName>
+        <default>false</default>
+        <label>Three Applicants</label>
+    </customValue>
+    <customValue>
+        <fullName>Four Applicants</fullName>
+        <default>false</default>
+        <label>Four Applicants</label>
+    </customValue>
+    <customValue>
+        <fullName>Five Applicants</fullName>
+        <default>false</default>
+        <label>Five Applicants</label>
+    </customValue>
+    <customValue>
+        <fullName>More than Five Applicants</fullName>
+        <default>false</default>
+        <label>More than Five Applicants</label>
+    </customValue>
+    <masterLabel>Case Sub Sub type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>
